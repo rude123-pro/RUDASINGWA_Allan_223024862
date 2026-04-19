@@ -1,0 +1,106 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif; 
+    color: black;
+    background-color: white;
+}
+
+
+.main-header {
+    background-color: blue; 
+    padding: 10px 20px;
+    height: 60px; 
+    display: flex;
+    align-items: flex-start; 
+    box-sizing: border-box;
+}
+
+.search-form {
+    display: flex;
+    gap: 5px; 
+}
+
+.search-input {
+    width: 250px;
+    height: 25px;
+    border: 1px solid #ccc;
+    padding: 2px 5px;
+    box-sizing: border-box;
+}
+
+.search-button {
+    height: 25px;
+    padding: 0 10px;
+    background-color: #f0f0f0; 
+    border: 1px solid #999;
+    cursor: pointer;
+}
+
+
+.main-container {
+    display: flex;
+
+}
+
+
+.sidebar {
+    background-color: #ffff00; 
+    width: 250px; 
+    min-height: calc(100vh - 60px);
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.sidebar ul {
+    list-style-type: disc; 
+    padding-left: 20px;
+    margin: 0;
+}
+
+.sidebar li {
+    margin-bottom: 8px; 
+}
+.sidebar a {
+    text-decoration: underline; 
+    color: blue;
+}
+
+.sidebar a:hover {
+    color: darkblue; 
+}
+
+
+.content-area {
+    flex: 1; 
+    padding: 40px;
+    box-sizing: border-box;
+}
+
+
+.page-title {
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 40px;
+    font-size: 2.5em; 
+    font-weight: bold;
+}
+
+
+.article-body {
+    max-width: 800px; 
+    margin-left: -30px; 
+}
+
+.article-image {
+    max-width: 50%; 
+    display: block;
+    margin-left: 0px; 
+}
+
+.article-body p {
+    font-size: 14px;
+    line-height: 1.6; 
+    margin-top: 0;
+}
